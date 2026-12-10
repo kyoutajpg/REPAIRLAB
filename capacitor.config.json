@@ -1,0 +1,7 @@
+{
+  "appId": "it.bancoottico.app",
+  "appName": "Banco Ottico",
+  "webDir": "www",
+  "backgroundColor": "#121216",
+  "android": { "backgroundColor": "#121216", "allowMixedContent": false }
+}

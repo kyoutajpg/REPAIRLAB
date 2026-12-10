@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Banco Ottico</string>
+    <string name="title_activity_main">Banco Ottico</string>
+    <string name="package_name">it.bancoottico.app</string>
+    <string name="custom_url_scheme">it.bancoottico.app</string>
+</resources>
